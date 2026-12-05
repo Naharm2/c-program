@@ -17,6 +17,6 @@ mode = a%b;
 printf("subtraction of (%d - %d) : %d \n", a, b, sub);
 printf("multiple of (%d * %d) : %d \n", a, b, mul);
 printf("division of (%d / %d) : %d \n", a, b, div);
-
+ printf("modulus of (%d %% %d) : %d \n", a, b, mode);
 return 0;
 }
