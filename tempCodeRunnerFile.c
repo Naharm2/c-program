@@ -1,14 +1,18 @@
 #include<stdio.h>
 int main() {
-    int factorial,number;
-    printf("enter a number to find its factorial: ");
-    scanf("%d",&number);
-    factorial=1;
-    while(number>0) {
-        factorial=factorial*number;
-        number--;
+    int digitcount = 0, othercount = 0;
+    char c;
+    printf("Enter a number aur a character: ");
+    while ((c = getchar()) != '\n\') {
+     if (c >= '0' && c <= '9') {
+        digitcount++;
+     }else{
+        othercount++;
 
-    }
-    printf("factorial is %d",factorial);
-    return 0;
+     }
+
+     
+ printf("Number of digits: %d\n", digitcount);
+ printf("number of other characters: %d\n", othercount);
+    return 0;   
 }
