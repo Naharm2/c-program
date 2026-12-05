@@ -1,18 +1,17 @@
-#include<stdio.h>
+#include <stdio.h>
+
 int main() {
-    int digitcount = 0, othercount = 0;
-    char c;
-    printf("Enter a number aur a character: ");
-    while ((c = getchar()) != '\n\') {
-     if (c >= '0' && c <= '9') {
-        digitcount++;
-     }else{
-        othercount++;
-
-     }
-
-     
- printf("Number of digits: %d\n", digitcount);
- printf("number of other characters: %d\n", othercount);
-    return 0;   
+    int number, sum = 0, digit;
+    
+    printf("Enter a number : ");
+    scanf("%d", &number);
+    +++++
+    while (number != 0) {
+        digit = number % 10;    // 1. आखिरी अंक निकालें
+        sum = sum + digit;      // 2. अंक को sum में जोड़ें
+        number = number / 10;   // 3. आखिरी अंक हटा दें
+    }
+    
+    printf("Sum = %d\n", sum);  // फाइनल उत्तर लूप के बाहर प्रिंट करें
+    return 0;
 }
