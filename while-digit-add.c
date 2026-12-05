@@ -9,9 +9,10 @@ int main() {
     while (number != 0) {
         digit = number % 10;
         sum = sum + digit;
+        
         number = number / 10;
     }
 
-    printf("Sum = %d\n", sum);ṅ
+    printf("Sum = %d\n", sum);
     return 0;
 }
