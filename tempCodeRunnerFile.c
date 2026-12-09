@@ -1,27 +1,23 @@
 #include <stdio.h>
 
 int main() {
-    int number, originalnumber, reversed = 0, digit;
+    int num, originalNum, remainder, result = 0;
 
-    printf("Enter a number : ");
-    scanf("%d", &number);
+    printf("Enter a 3-digit number: ");
+    scanf("%d", &num);
 
-    originalnumber = number; // Save the original input
+    originalNum = num;
 
-    while (number != 0) {
-        digit = number % 10;
-        reversed = reversed * 10 + digit; // Build the reverse starting from 0
-        number = number / 10;
+    while (originalNum != 0) {
+        remainder = originalNum % 10;
+        result += remainder * remainder * remainder;
+        originalNum /= 10;
     }
 
-    printf("The reverse of the number is : %d\n", reversed);
-
-    // Compare the original number with the reversed number
-    if (originalnumber >= 0 && originalnumber == reversed) {
-        printf("%d is a palindrome.\n", originalnumber);
-    } else {
-        printf("%d is not a palindrome.\n", originalnumber);
-    }
+    if (result == num)
+        printf("%d is an Armstrong number.\n", num);
+    else
+        printf("%d is not an Armstrong number.\n", num);
 
     return 0;
 }
