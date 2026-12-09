@@ -1,23 +1,14 @@
-#include <stdio.h>
+#include<stdio.h>
+int main()
+{
+    int marks[5];
+    int i;
+    for (i=0;i<5;i++)
+    {
+        printf("Enter marks of student %d: ",i+1);
+        scanf("%d",&marks[i]);
 
-int main() {
-    int num, originalNum, remainder, result = 0;
-
-    printf("Enter a 3-digit number: ");
-    scanf("%d", &num);
-
-    originalNum = num;
-
-    while (originalNum != 0) {
-        remainder = originalNum % 10;
-        result += remainder * remainder * remainder;
-        originalNum /= 10;
     }
-
-    if (result == num)
-        printf("%d is an Armstrong number.\n", num);
-    else
-        printf("%d is not an Armstrong number.\n", num);
-
     return 0;
+    
 }
