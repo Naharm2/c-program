@@ -1,22 +1,20 @@
 #include<stdio.h>
 int main() {
-            
-    int number ;
-    printf("Enter the  number : \n");
-    scanf("%d", &number);
-    if(number > 0) {
-        printf("this is your positive number  %d",number);
+    int a , b , c ;
+    printf ("enter the three numbers");
+    scanf("%d%d%d",&a,&b,&c);
+    if (a > b && a > c){
+        printf(" A is the largest number");
+    }
+    else if ( b > a && b > c){
+        printf("B is the largest number");
 
     }
-    else if (number < 0){
-        printf("this is your negative number %d",number);
+    else if (c > a && c > b){
+        printf("C is the greatest number");
     }
-    else if(number == 0 ){
-        printf("this is your number zero %d  ",number   );
-
+    else {
+        printf("Two or all numbers are equal");
     }
-    else{
-        printf("Not valid Number");
-    }
-  return 0;
+    return 0;
 }
