@@ -1,20 +1,25 @@
 #include<stdio.h>
 int main()
 {
-    int input[5], i, sum = 0;
-    float average; // Decimal value ke liye float
-
-    for (i = 0; i < 5; i++)
-    {
-        printf("Enter number %d: ", i + 1);
-        scanf("%d", &input[i]);
-        sum = sum + input[i]; // Har number input hote hi sum mein jud jayega
+    int num[5],i;
+    for(i = 0; i < 5; i++){
+        printf("Enter the number %d:",num,i);
+        scanf("%d",&input[i]);
     }
-
-    average = sum / 5.0; // 5.0 likhne se sahi decimal average milega
-
-    printf("Sum: %d\n", sum);
-    printf("Average: %.2f\n", average); // %.2f se decimal ke baad 2 ank dikhenge
-
-    return 0;
+   if (num[0] > num[1] && num[0] > num[2] && num[0] > num[3] && num[0] > num[4]){
+        printf("The largest number is: %d",num[0]);
+    }
+    else if (num[1] > num[0] && num[1] > num[2] && num[1] > num[3] && num[1] > num[4]){
+        printf("The largest number is: %d",num[1]);
+    }
+    else if (num[2] > num[0] && num[2] > num[1] && num[2] > num[3] && num[2] > num[4]){
+        printf("The largest number is: %d",num[2]);
+    }
+    else if (num[3] > num[0] && num[3] > num[1] && num[3] > num[2] && num[3] > num[4]){
+        printf("The largest number is: %d",num[3]);
+    }
+    else{
+        printf("The largest number is: %d",num[4]);
+    }
+return 0;
 }
